@@ -17,7 +17,6 @@ object StreakCalculator {
         val latest = unique.first()
         if (latest.isBefore(today.minusDays(1))) return 0
 
-        // Идём по списку и считаем непрерывную последовательность
         var streak = 1
         var expected = latest.minusDays(1)
         for (i in 1 until unique.size) {
