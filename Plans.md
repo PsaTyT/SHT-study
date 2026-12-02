@@ -7,4 +7,4 @@
 7. Today is a great day. Mother's day in Russia
 8. The Banach–Tarski paradox: a sphere can be split into a finite number of parts and reassembled into two spheres of the same size (although the parts must be immeasurable abstractions, not real objects).
 9. Yaaaapiiii, winter comes to us
-10. life goes on and on and on...
+10. life goes on and on and on... and so on
