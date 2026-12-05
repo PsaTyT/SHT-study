@@ -8,3 +8,4 @@
 8. The Banach–Tarski paradox: a sphere can be split into a finite number of parts and reassembled into two spheres of the same size (although the parts must be immeasurable abstractions, not real objects).
 9. Yaaaapiiii, winter comes to us
 10. life goes on and on and on... and so on
+11. Yey, participation in the hackathon is going quite successfully
