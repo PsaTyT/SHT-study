@@ -10,3 +10,4 @@
 10. life goes on and on and on... and so on
 11. Yey, participation in the hackathon is going quite successfully
 12. N. E. Zhukovsky: “Mathematics has its own beauty, just like painting and poetry.”
+13. I hate my work
